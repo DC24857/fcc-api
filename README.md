@@ -1,4 +1,18 @@
-# Product Inventory API
+<div align="center">
+
+# 📦 Product Inventory API
+
+API REST de gestión de inventario con FastAPI + SQLite: CRUD, paginación, validación y pruebas.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white) ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+[![Part of DC's portfolio](https://img.shields.io/badge/Portfolio-DC24857-181717?style=flat&logo=github)](https://github.com/DC24857)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/david-c-273b7458/)
+
+</div>
+
+---
 
 A REST API for managing product inventory built with **FastAPI** and **SQLite**.
 
@@ -247,3 +261,10 @@ For testing, a separate test database (`test_inventory.db`) is used and cleaned 
 ## License
 
 MIT
+---
+
+<div align="center">
+
+<sub>Parte de mi portafolio · [Ver más proyectos](https://github.com/DC24857) · [LinkedIn](https://www.linkedin.com/in/david-c-273b7458/)</sub>
+
+</div>
